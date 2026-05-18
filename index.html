@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Hallway FPS</title>
+
+    <link rel="stylesheet" href="./assets/styles/main.css" />
+    <link rel="icon" href="./assets/img/favicon.png" type="image/png" />
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.176.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.176.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <div id="blocker">
+        <div id="instructions">
+            <p>Cargando mundo...</p>
+        </div>
+    </div>
+
+    <div id="container"></div>
+
+    <script type="module" src="./assets/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #000;
+}
+
+canvas {
+    display: block;
+}
+
+#blocker {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 10;
+}
+
+#instructions {
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+
+    user-select: none;
+    cursor: pointer;
+
+    padding: 20px;
+}
+
+#instructions p {
+    margin: 10px 0;
+}
